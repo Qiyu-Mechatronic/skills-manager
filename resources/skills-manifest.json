@@ -1,0 +1,42 @@
+[
+  {
+    "id": "pdf-review",
+    "name": "PDF 审阅",
+    "description": "读取、检查并验证 PDF 文档，适用于需要关注版式还原的场景。",
+    "category": "文档处理",
+    "tags": ["pdf", "文档", "审阅"],
+    "version": "1.0.0",
+    "verified": true,
+    "compatibleAgents": ["codex", "accio"]
+  },
+  {
+    "id": "spreadsheet-analysis",
+    "name": "表格分析",
+    "description": "创建、检查并总结包含公式、数据表和多工作表的电子表格。",
+    "category": "数据分析",
+    "tags": ["xlsx", "csv", "分析"],
+    "version": "1.0.0",
+    "verified": true,
+    "compatibleAgents": ["codex", "accio"]
+  },
+  {
+    "id": "ui-polish",
+    "name": "界面打磨",
+    "description": "用实用的 UI/UX 检查方法优化 Web 应用界面体验。",
+    "category": "产品设计",
+    "tags": ["ui", "ux", "前端"],
+    "version": "1.0.0",
+    "verified": true,
+    "compatibleAgents": ["codex", "accio"]
+  },
+  {
+    "id": "security-review",
+    "name": "安全审查",
+    "description": "检查代码中的常见安全风险，并给出默认安全的实现建议。",
+    "category": "工程研发",
+    "tags": ["安全", "审查", "代码"],
+    "version": "1.0.0",
+    "verified": true,
+    "compatibleAgents": ["codex", "accio"]
+  }
+]
